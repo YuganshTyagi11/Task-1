@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+court_queries.db
+.env
